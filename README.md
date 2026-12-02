@@ -5,6 +5,9 @@ continuous and jump components, testing for jumps, comparing realized-range and
 realized-volatility estimators, modelling long memory in daily variance, and fitting an
 ACD model to transaction durations.
 
+The same pipeline extends to intraday feature extraction from minute-level bars —
+realized volatility, jump share, realized range, and intraday seasonality adjustment.
+
 The whole analysis lives in a single, self-contained R Markdown document:
 **[`analysis.Rmd`](analysis.Rmd)**.
 
